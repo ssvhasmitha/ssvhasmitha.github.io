@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Portfolio | Your Name</title>
+
+    <meta name="description" content="AI-inspired brutalist portfolio showcasing projects, skills and experience.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f0e8;
+            color: #111;
+            line-height: 1.4;
+        }
+
+        /* HEADER */
+        header {
+            border-bottom: 5px solid #111;
+            background: #d9ff00;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: -2px;
+        }
+
+        nav a {
+            color: #111;
+            text-decoration: none;
+            font-weight: 800;
+            margin-left: 25px;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            background: #111;
+            color: #d9ff00;
+            padding: 5px;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 90vh;
+            padding: 70px 5%;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(60px, 10vw, 150px);
+            line-height: .8;
+            letter-spacing: -8px;
+            font-weight: 1000;
+            text-transform: uppercase;
+        }
+
+        .hero h1 span {
+            color: #ff3b30;
+        }
+
+        .hero-text {
+            margin-top: 35px;
+            font-size: 20px;
+            max-width: 650px;
+            font-weight: 700;
+        }
+
+        .ai-box {
+            background: #111;
+            color: #fff;
+            border: 6px solid #111;
+            padding: 30px;
+            box-shadow: 15px 15px 0 #ff3b30;
+            transform: rotate(2deg);
+        }
+
+        .ai-box h2 {
+            color: #d9ff00;
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .terminal {
+            background: #222;
+            border: 3px solid #fff;
+            padding: 20px;
+            font-family: monospace;
+            color: #d9ff00;
+        }
+
+        /* GENERAL */
+        section {
+            padding: 90px 5%;
+            border-top: 5px solid #111;
+        }
+
+        .section-title {
+            font-size: clamp(45px, 7vw, 100px);
+            text-transform: uppercase;
+            font-weight: 1000;
+            letter-spacing: -5px;
+            margin-bottom: 50px;
+        }
+
+        /* ABOUT */
+        .about {
+            background: #ff3b30;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .about p {
+            font-size: 25px;
+            font-weight: 800;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .stat {
+            background: #d9ff00;
+            border: 5px solid #111;
+            padding: 25px;
+            box-shadow: 8px 8px 0 #111;
+        }
+
+        .stat h3 {
+            font-size: 45px;
+        }
+
+        .stat p {
+            font-size: 16px;
+        }
+
+        /* SKILLS */
+        .skills {
+            background: #fff;
+        }
+
+        .skill-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            border: 4px solid #111;
+            padding: 18px 25px;
+            font-size: 22px;
+            font-weight: 900;
+            background: #f4f0e8;
+            box-shadow: 6px 6px 0 #111;
+        }
+
+        .skill:nth-child(2n) {
+            background: #d9ff00;
+        }
+
+        .skill:nth-child(3n) {
+            background: #ff3b30;
+        }
+
+        /* PROJECTS */
+        .projects {
+            background: #d9ff00;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 35px;
+        }
+
+        .project {
+            border: 6px solid #111;
+            background: #f4f0e8;
+            padding: 30px;
+            box-shadow: 12px 12px 0 #111;
+            transition: .2s;
+        }
+
+        .project:hover {
+            transform: translate(-6px, -6px);
+            box-shadow: 18px 18px 0 #ff3b30;
+        }
+
+        .project-number {
+            font-size: 20px;
+            font-weight: 900;
+        }
+
+        .project h3 {
+            font-size: 40px;
+            margin: 20px 0;
+            text-transform: uppercase;
+        }
+
+        .project p {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .project-tag {
+            display: inline-block;
+            margin-top: 25px;
+            border: 3px solid #111;
+            padding: 8px 12px;
+            font-weight: 900;
+            background: #fff;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #111;
+            color: white;
+        }
+
+        .contact .section-title {
+            color: #d9ff00;
+        }
+
+        .contact-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            font-size: 25px;
+            font-weight: 700;
+        }
+
+        .contact-info a {
+            color: #d9ff00;
+            display: block;
+            margin-top: 15px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 18px;
+            border: 4px solid white;
+            background: #222;
+            color: white;
+            font-size: 17px;
+            font-family: inherit;
+        }
+
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        button {
+            padding: 18px;
+            border: 4px solid #fff;
+            background: #ff3b30;
+            color: #111;
+            font-size: 20px;
+            font-weight: 1000;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d9ff00;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 25px 5%;
+            background: #d9ff00;
+            border-top: 5px solid #111;
+            display: flex;
+            justify-content: space-between;
+            font-weight: 900;
+        }
+
+        /* MOBILE */
+        @media (max-width: 800px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 13px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 60px;
+            }
+
+            .hero h1 {
+                font-size: 70px;
+                letter-spacing: -5px;
+            }
+
+            .about,
+            .contact-box {
+                grid-template-columns: 1fr;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 55px;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">YOUR.NAME_AI</div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero">
+
+            <div>
+                <h1>
+                    BUILD<br>
+                    <span>SMART</span><br>
+                    STUFF.
+                </h1>
+
+                <p class="hero-text">
+                    Hello! I'm <strong>Your Name</strong> — a developer
+                    interested in Artificial Intelligence, web development
+                    and creative digital experiences.
+                </p>
+            </div>
+
+            <div class="ai-box">
+                <h2>AI_SYSTEM.exe</h2>
+
+                <div class="terminal">
+                    > initializing portfolio...<br><br>
+                    > AI: ONLINE<br>
+                    > HTML: READY<br>
+                    > CSS: READY<br>
+                    > JAVASCRIPT: READY<br>
+                    > CREATIVITY: 100%<br><br>
+                    > STATUS: BUILDING THE FUTURE_
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+
+            <div>
+                <h2 class="section-title">ABOUT<br>ME</h2>
+
+                <p>
+                    I'm a passionate student and developer who enjoys
+                    turning ideas into websites, applications and
+                    AI-powered experiences.
+                </p>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <h3>01</h3>
+                    <p>Creative Thinker</p>
+                </div>
+
+                <div class="stat">
+                    <h3>02</h3>
+                    <p>Problem Solver</p>
+                </div>
+
+                <div class="stat">
+                    <h3>03</h3>
+                    <p>AI Explorer</p>
+                </div>
+
+                <div class="stat">
+                    <h3>04</h3>
+                    <p>Web Developer</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="skills" id="skills">
+
+            <h2 class="section-title">SKILLS</h2>
+
+            <div class="skill-grid">
+
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Python</div>
+                <div class="skill">C</div>
+                <div class="skill">GitHub</div>
+                <div class="skill">AI / ML</div>
+                <div class="skill">UI DESIGN</div>
+                <div class="skill">RESPONSIVE DESIGN</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="projects" id="projects">
+
+            <h2 class="section-title">PROJECTS</h2>
+
+            <div class="project-grid">
+
+                <article class="project">
+                    <span class="project-number">PROJECT_01</span>
+
+                    <h3>MediCare Plus</h3>
+
+                    <p>
+                        A modern healthcare website designed to provide
+                        information about medical services, appointments
+                        and healthcare solutions.
+                    </p>
+
+                    <span class="project-tag">
+                        HTML / CSS / JS
+                    </span>
+                </article>
+
+
+                <article class="project">
+                    <span class="project-number">PROJECT_02</span>
+
+                    <h3>AI Assistant</h3>
+
+                    <p>
+                        An experimental AI-based interface designed to
+                        demonstrate intelligent interaction and
+                        futuristic user experience.
+                    </p>
+
+                    <span class="project-tag">
+                        AI / PYTHON
+                    </span>
+                </article>
+
+
+                <article class="project">
+                    <span class="project-number">PROJECT_03</span>
+
+                    <h3>Hotel Website</h3>
+
+                    <p>
+                        A responsive hotel website featuring rooms,
+                        services, gallery and contact sections.
+                    </p>
+
+                    <span class="project-tag">
+                        HTML / CSS / JS
+                    </span>
+                </article>
+
+
+                <article class="project">
+                    <span class="project-number">PROJECT_04</span>
+
+                    <h3>My Portfolio</h3>
+
+                    <p>
+                        A brutalist portfolio combining bold typography,
+                        AI-inspired visuals and interactive web design.
+                    </p>
+
+                    <span class="project-tag">
+                        BRUTALISM
+                    </span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+
+            <h2 class="section-title">LET'S<br>TALK.</h2>
+
+            <div class="contact-box">
+
+                <div class="contact-info">
+
+                    <p>
+                        Have an idea, project or collaboration?
+                        Let's build something interesting.
+                    </p>
+
+                    <a href="mailto:yourname@email.com">
+                        yourname@email.com
+                    </a>
+
+                    <a href="#">
+                        GitHub → @yourusername
+                    </a>
+
+                    <a href="#">
+                        LinkedIn → @yourusername
+                    </a>
+
+                </div>
+
+
+                <form onsubmit="sendMessage(event)">
+
+                    <input
+                        type="text"
+                        placeholder="YOUR NAME"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        placeholder="YOUR EMAIL"
+                        required
+                    >
+
+                    <textarea
+                        placeholder="YOUR MESSAGE"
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        SEND MESSAGE →
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <span>© 2026 YOUR NAME</span>
+        <span>BUILT WITH HTML + CSS + AI</span>
+    </footer>
+
+
+    <script>
+        function sendMessage(event) {
+            event.preventDefault();
+
+            alert("Message submitted! Connect this form to your backend or Formspree to receive messages.");
+        }
+    </script>
+
+</body>
+</html>
