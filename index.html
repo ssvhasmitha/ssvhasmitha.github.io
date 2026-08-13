@@ -1,18 +1,24 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>AI Portfolio | Your Name</title>
+    <title>SSV Hasmitha | B.Tech Student & AI Explorer</title>
 
-    <meta name="description" content="AI-inspired brutalist portfolio showcasing projects, skills and experience.">
+    <meta name="description"
+          content="Portfolio of SSV Hasmitha, a B.Tech student at Sai University interested in technology, AI, dancing and chess.">
 
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -107,7 +113,7 @@
             color: #d9ff00;
         }
 
-        /* GENERAL */
+        /* GENERAL SECTIONS */
         section {
             padding: 90px 5%;
             border-top: 5px solid #111;
@@ -153,6 +159,42 @@
 
         .stat p {
             font-size: 16px;
+        }
+
+        /* HOBBIES */
+        .hobbies {
+            background: #fff;
+        }
+
+        .hobby-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .hobby {
+            border: 5px solid #111;
+            padding: 35px;
+            background: #f4f0e8;
+            box-shadow: 8px 8px 0 #111;
+        }
+
+        .hobby:nth-child(2) {
+            background: #d9ff00;
+        }
+
+        .hobby:nth-child(3) {
+            background: #ff3b30;
+        }
+
+        .hobby h3 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .hobby p {
+            font-size: 18px;
+            font-weight: 700;
         }
 
         /* SKILLS */
@@ -257,6 +299,7 @@
             color: #d9ff00;
             display: block;
             margin-top: 15px;
+            text-decoration: none;
         }
 
         form {
@@ -333,7 +376,8 @@
                 grid-template-columns: 1fr;
             }
 
-            .project-grid {
+            .project-grid,
+            .hobby-grid {
                 grid-template-columns: 1fr;
             }
 
@@ -357,14 +401,19 @@
 
     <!-- HEADER -->
     <header>
-        <div class="logo">YOUR.NAME_AI</div>
+
+        <div class="logo">
+            SSV.HASMITHA
+        </div>
 
         <nav>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
+            <a href="#hobbies">Hobbies</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
+
     </header>
 
 
@@ -374,31 +423,38 @@
         <section class="hero">
 
             <div>
+
                 <h1>
-                    BUILD<br>
-                    <span>SMART</span><br>
-                    STUFF.
+                    HELLO<br>
+                    I'M <span>HAS</span><br>
+                    MITHA.
                 </h1>
 
                 <p class="hero-text">
-                    Hello! I'm <strong>Your Name</strong> — a developer
-                    interested in Artificial Intelligence, web development
-                    and creative digital experiences.
+                    I'm <strong>SSV Hasmitha</strong>, a B.Tech student
+                    at <strong>Sai University</strong> who is passionate
+                    about technology, creativity, Artificial Intelligence
+                    and building interesting digital experiences.
                 </p>
+
             </div>
 
+
             <div class="ai-box">
-                <h2>AI_SYSTEM.exe</h2>
+
+                <h2>HASMITHA_AI.exe</h2>
 
                 <div class="terminal">
                     > initializing portfolio...<br><br>
-                    > AI: ONLINE<br>
-                    > HTML: READY<br>
-                    > CSS: READY<br>
-                    > JAVASCRIPT: READY<br>
-                    > CREATIVITY: 100%<br><br>
-                    > STATUS: BUILDING THE FUTURE_
+                    > NAME: SSV HASMITHA<br>
+                    > STATUS: B.TECH STUDENT<br>
+                    > UNIVERSITY: SAI UNIVERSITY<br>
+                    > AI: EXPLORING<br>
+                    > DANCE: ACTIVE<br>
+                    > CHESS: ACTIVE<br><br>
+                    > STATUS: READY TO CREATE_
                 </div>
+
             </div>
 
         </section>
@@ -408,35 +464,40 @@
         <section class="about" id="about">
 
             <div>
-                <h2 class="section-title">ABOUT<br>ME</h2>
+
+                <h2 class="section-title">
+                    ABOUT<br>ME
+                </h2>
 
                 <p>
-                    I'm a passionate student and developer who enjoys
-                    turning ideas into websites, applications and
-                    AI-powered experiences.
+                    I'm SSV Hasmitha, a B.Tech student at Sai University.
+                    I enjoy learning new technologies, developing websites,
+                    exploring AI and solving problems creatively.
                 </p>
+
             </div>
+
 
             <div class="stats">
 
                 <div class="stat">
                     <h3>01</h3>
-                    <p>Creative Thinker</p>
+                    <p>B.Tech Student</p>
                 </div>
 
                 <div class="stat">
                     <h3>02</h3>
-                    <p>Problem Solver</p>
-                </div>
-
-                <div class="stat">
-                    <h3>03</h3>
                     <p>AI Explorer</p>
                 </div>
 
                 <div class="stat">
+                    <h3>03</h3>
+                    <p>Creative Thinker</p>
+                </div>
+
+                <div class="stat">
                     <h3>04</h3>
-                    <p>Web Developer</p>
+                    <p>Problem Solver</p>
                 </div>
 
             </div>
@@ -447,7 +508,9 @@
         <!-- SKILLS -->
         <section class="skills" id="skills">
 
-            <h2 class="section-title">SKILLS</h2>
+            <h2 class="section-title">
+                SKILLS
+            </h2>
 
             <div class="skill-grid">
 
@@ -458,8 +521,51 @@
                 <div class="skill">C</div>
                 <div class="skill">GitHub</div>
                 <div class="skill">AI / ML</div>
-                <div class="skill">UI DESIGN</div>
-                <div class="skill">RESPONSIVE DESIGN</div>
+                <div class="skill">Web Development</div>
+                <div class="skill">Problem Solving</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOBBIES -->
+        <section class="hobbies" id="hobbies">
+
+            <h2 class="section-title">
+                HOBBIES
+            </h2>
+
+            <div class="hobby-grid">
+
+                <div class="hobby">
+                    <h3>💃 DANCING</h3>
+
+                    <p>
+                        Dancing is one of my favourite ways to express
+                        creativity, energy and personality.
+                    </p>
+                </div>
+
+
+                <div class="hobby">
+                    <h3>♟ CHESS</h3>
+
+                    <p>
+                        I enjoy playing chess and challenging myself
+                        with strategy, planning and logical thinking.
+                    </p>
+                </div>
+
+
+                <div class="hobby">
+                    <h3>💻 TECHNOLOGY</h3>
+
+                    <p>
+                        I enjoy exploring new technologies, coding and
+                        learning about Artificial Intelligence.
+                    </p>
+                </div>
 
             </div>
 
@@ -469,46 +575,39 @@
         <!-- PROJECTS -->
         <section class="projects" id="projects">
 
-            <h2 class="section-title">PROJECTS</h2>
+            <h2 class="section-title">
+                PROJECTS
+            </h2>
+
 
             <div class="project-grid">
 
                 <article class="project">
-                    <span class="project-number">PROJECT_01</span>
+
+                    <span class="project-number">
+                        PROJECT_01
+                    </span>
 
                     <h3>MediCare Plus</h3>
 
                     <p>
-                        A modern healthcare website designed to provide
-                        information about medical services, appointments
-                        and healthcare solutions.
+                        A healthcare website designed to provide
+                        information about medical services,
+                        appointments and healthcare solutions.
                     </p>
 
                     <span class="project-tag">
                         HTML / CSS / JS
                     </span>
+
                 </article>
 
 
                 <article class="project">
-                    <span class="project-number">PROJECT_02</span>
 
-                    <h3>AI Assistant</h3>
-
-                    <p>
-                        An experimental AI-based interface designed to
-                        demonstrate intelligent interaction and
-                        futuristic user experience.
-                    </p>
-
-                    <span class="project-tag">
-                        AI / PYTHON
+                    <span class="project-number">
+                        PROJECT_02
                     </span>
-                </article>
-
-
-                <article class="project">
-                    <span class="project-number">PROJECT_03</span>
 
                     <h3>Hotel Website</h3>
 
@@ -520,22 +619,49 @@
                     <span class="project-tag">
                         HTML / CSS / JS
                     </span>
+
                 </article>
 
 
                 <article class="project">
-                    <span class="project-number">PROJECT_04</span>
 
-                    <h3>My Portfolio</h3>
+                    <span class="project-number">
+                        PROJECT_03
+                    </span>
+
+                    <h3>AI Explorer</h3>
 
                     <p>
-                        A brutalist portfolio combining bold typography,
-                        AI-inspired visuals and interactive web design.
+                        An AI-inspired project concept focused on
+                        exploring intelligent digital experiences
+                        and modern technology.
+                    </p>
+
+                    <span class="project-tag">
+                        AI / PYTHON
+                    </span>
+
+                </article>
+
+
+                <article class="project">
+
+                    <span class="project-number">
+                        PROJECT_04
+                    </span>
+
+                    <h3>Portfolio</h3>
+
+                    <p>
+                        A brutalist personal portfolio created to
+                        showcase my skills, hobbies, projects and
+                        journey as a B.Tech student.
                     </p>
 
                     <span class="project-tag">
                         BRUTALISM
                     </span>
+
                 </article>
 
             </div>
@@ -546,27 +672,30 @@
         <!-- CONTACT -->
         <section class="contact" id="contact">
 
-            <h2 class="section-title">LET'S<br>TALK.</h2>
+            <h2 class="section-title">
+                LET'S<br>TALK.
+            </h2>
+
 
             <div class="contact-box">
 
                 <div class="contact-info">
 
                     <p>
-                        Have an idea, project or collaboration?
-                        Let's build something interesting.
+                        Interested in technology, collaboration or
+                        creative projects? Feel free to connect with me.
                     </p>
 
                     <a href="mailto:yourname@email.com">
-                        yourname@email.com
+                        Email → yourname@email.com
                     </a>
 
                     <a href="#">
-                        GitHub → @yourusername
+                        GitHub → Add your GitHub
                     </a>
 
                     <a href="#">
-                        LinkedIn → @yourusername
+                        LinkedIn → Add your LinkedIn
                     </a>
 
                 </div>
@@ -606,18 +735,33 @@
 
     <!-- FOOTER -->
     <footer>
-        <span>© 2026 YOUR NAME</span>
-        <span>BUILT WITH HTML + CSS + AI</span>
+
+        <span>
+            © 2026 SSV HASMITHA
+        </span>
+
+        <span>
+            B.TECH • SAI UNIVERSITY • AI EXPLORER
+        </span>
+
     </footer>
 
 
     <script>
+
         function sendMessage(event) {
+
             event.preventDefault();
 
-            alert("Message submitted! Connect this form to your backend or Formspree to receive messages.");
+            alert(
+                "Thank you for visiting my portfolio! " +
+                "The contact form is ready to be connected to an email service."
+            );
+
         }
+
     </script>
 
 </body>
 </html>
+```
