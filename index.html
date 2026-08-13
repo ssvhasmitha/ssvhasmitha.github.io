@@ -1,14 +1,13 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SSV Hasmitha | B.Tech Student & AI Explorer</title>
+    <title>SSV Hasmitha | AI Portfolio</title>
 
     <meta name="description"
-          content="Portfolio of SSV Hasmitha, a B.Tech student at Sai University interested in technology, AI, dancing and chess.">
+          content="Portfolio of SSV Hasmitha, a B.Tech student at Sai University interested in Artificial Intelligence, technology and creative digital experiences.">
 
     <style>
         * {
@@ -25,340 +24,309 @@
             font-family: Arial, Helvetica, sans-serif;
             background: #f4f0e8;
             color: #111;
-            line-height: 1.4;
+            overflow-x: hidden;
         }
 
-        /* HEADER */
-        header {
-            border-bottom: 5px solid #111;
-            background: #d9ff00;
-            padding: 20px 5%;
+        /* NAVBAR */
+        nav {
+            background: #c8ff00;
+            border-bottom: 10px solid #111;
+            padding: 25px 5%;
             display: flex;
             justify-content: space-between;
             align-items: center;
             position: sticky;
             top: 0;
-            z-index: 100;
+            z-index: 1000;
         }
 
         .logo {
             font-size: 28px;
-            font-weight: 900;
+            font-weight: 1000;
             letter-spacing: -2px;
         }
 
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
         nav a {
-            color: #111;
             text-decoration: none;
-            font-weight: 800;
-            margin-left: 25px;
-            text-transform: uppercase;
+            color: #111;
+            font-weight: 900;
+            font-size: 18px;
         }
 
         nav a:hover {
-            background: #111;
-            color: #d9ff00;
-            padding: 5px;
+            color: #ff3131;
         }
 
         /* HERO */
         .hero {
             min-height: 90vh;
-            padding: 70px 5%;
+            padding: 80px 5%;
             display: grid;
-            grid-template-columns: 1.5fr 1fr;
-            gap: 40px;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 50px;
             align-items: center;
         }
 
         .hero h1 {
-            font-size: clamp(60px, 10vw, 150px);
-            line-height: .8;
-            letter-spacing: -8px;
+            font-size: clamp(70px, 10vw, 150px);
+            line-height: 0.78;
             font-weight: 1000;
-            text-transform: uppercase;
+            letter-spacing: -8px;
         }
 
         .hero h1 span {
-            color: #ff3b30;
+            color: #ff3131;
         }
 
         .hero-text {
-            margin-top: 35px;
-            font-size: 20px;
-            max-width: 650px;
+            margin-top: 45px;
+            font-size: 22px;
             font-weight: 700;
+            line-height: 1.5;
+            max-width: 700px;
         }
 
-        .ai-box {
+        .hero-buttons {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 18px 28px;
             background: #111;
-            color: #fff;
-            border: 6px solid #111;
-            padding: 30px;
-            box-shadow: 15px 15px 0 #ff3b30;
-            transform: rotate(2deg);
+            color: white;
+            text-decoration: none;
+            font-weight: 900;
+            border: 4px solid #111;
+            box-shadow: 8px 8px 0 #ff3131;
         }
 
-        .ai-box h2 {
-            color: #d9ff00;
-            font-size: 35px;
-            margin-bottom: 20px;
+        .btn:hover {
+            background: #c8ff00;
+            color: #111;
+            transform: translate(4px, 4px);
+            box-shadow: 4px 4px 0 #ff3131;
+        }
+
+        /* TERMINAL */
+        .terminal-wrapper {
+            position: relative;
         }
 
         .terminal {
-            background: #222;
-            border: 3px solid #fff;
-            padding: 20px;
-            font-family: monospace;
-            color: #d9ff00;
-        }
-
-        /* GENERAL SECTIONS */
-        section {
-            padding: 90px 5%;
-            border-top: 5px solid #111;
-        }
-
-        .section-title {
-            font-size: clamp(45px, 7vw, 100px);
-            text-transform: uppercase;
-            font-weight: 1000;
-            letter-spacing: -5px;
-            margin-bottom: 50px;
-        }
-
-        /* ABOUT */
-        .about {
-            background: #ff3b30;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-        }
-
-        .about p {
-            font-size: 25px;
-            font-weight: 800;
-        }
-
-        .stats {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-
-        .stat {
-            background: #d9ff00;
+            background: #111;
+            color: #c8ff00;
+            padding: 35px;
             border: 5px solid #111;
+            box-shadow: 15px 15px 0 #ff3131;
+            transform: rotate(2deg);
+        }
+
+        .terminal h2 {
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .terminal-screen {
+            border: 3px solid white;
             padding: 25px;
-            box-shadow: 8px 8px 0 #111;
-        }
-
-        .stat h3 {
-            font-size: 45px;
-        }
-
-        .stat p {
+            background: #222;
+            font-family: "Courier New", monospace;
+            line-height: 2;
             font-size: 16px;
         }
 
-        /* HOBBIES */
-        .hobbies {
-            background: #fff;
+        .cursor {
+            animation: blink 1s infinite;
         }
 
-        .hobby-grid {
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 100px 5%;
+            border-top: 10px solid #111;
+        }
+
+        .section-title {
+            font-size: clamp(50px, 8vw, 110px);
+            font-weight: 1000;
+            line-height: 0.85;
+            margin-bottom: 60px;
+            letter-spacing: -5px;
+        }
+
+        .section-title span {
+            color: #ff3131;
+        }
+
+        /* ABOUT */
+        .about-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
         }
 
-        .hobby {
+        .card {
+            background: white;
             border: 5px solid #111;
             padding: 35px;
-            background: #f4f0e8;
-            box-shadow: 8px 8px 0 #111;
+            box-shadow: 12px 12px 0 #111;
         }
 
-        .hobby:nth-child(2) {
-            background: #d9ff00;
+        .card h3 {
+            font-size: 32px;
+            margin-bottom: 20px;
         }
 
-        .hobby:nth-child(3) {
-            background: #ff3b30;
-        }
-
-        .hobby h3 {
-            font-size: 35px;
-            margin-bottom: 10px;
-        }
-
-        .hobby p {
-            font-size: 18px;
-            font-weight: 700;
+        .card p {
+            font-size: 20px;
+            line-height: 1.6;
+            font-weight: 600;
         }
 
         /* SKILLS */
         .skills {
-            background: #fff;
-        }
-
-        .skill-grid {
             display: flex;
             flex-wrap: wrap;
-            gap: 15px;
+            gap: 18px;
         }
 
         .skill {
+            background: #c8ff00;
             border: 4px solid #111;
             padding: 18px 25px;
-            font-size: 22px;
-            font-weight: 900;
-            background: #f4f0e8;
+            font-size: 20px;
+            font-weight: 1000;
             box-shadow: 6px 6px 0 #111;
         }
 
-        .skill:nth-child(2n) {
-            background: #d9ff00;
-        }
-
-        .skill:nth-child(3n) {
-            background: #ff3b30;
+        .skill:nth-child(even) {
+            background: #ff3131;
+            color: white;
         }
 
         /* PROJECTS */
         .projects {
-            background: #d9ff00;
-        }
-
-        .project-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 35px;
+            gap: 30px;
         }
 
         .project {
-            border: 6px solid #111;
-            background: #f4f0e8;
-            padding: 30px;
-            box-shadow: 12px 12px 0 #111;
-            transition: .2s;
-        }
-
-        .project:hover {
-            transform: translate(-6px, -6px);
-            box-shadow: 18px 18px 0 #ff3b30;
-        }
-
-        .project-number {
-            font-size: 20px;
-            font-weight: 900;
+            background: #111;
+            color: white;
+            padding: 35px;
+            border: 5px solid #111;
+            box-shadow: 12px 12px 0 #c8ff00;
         }
 
         .project h3 {
-            font-size: 40px;
-            margin: 20px 0;
-            text-transform: uppercase;
+            font-size: 35px;
+            color: #c8ff00;
+            margin-bottom: 20px;
         }
 
         .project p {
             font-size: 18px;
-            font-weight: 600;
+            line-height: 1.6;
         }
 
-        .project-tag {
-            display: inline-block;
-            margin-top: 25px;
-            border: 3px solid #111;
-            padding: 8px 12px;
-            font-weight: 900;
-            background: #fff;
+        /* HOBBIES */
+        .hobbies {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .hobby {
+            min-height: 250px;
+            padding: 35px;
+            border: 5px solid #111;
+            background: #ff3131;
+            color: white;
+            box-shadow: 12px 12px 0 #111;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .hobby:nth-child(2) {
+            background: #c8ff00;
+            color: #111;
+        }
+
+        .hobby-number {
+            font-size: 25px;
+            font-weight: 1000;
+        }
+
+        .hobby h3 {
+            font-size: 55px;
+            font-weight: 1000;
         }
 
         /* CONTACT */
-        .contact {
-            background: #111;
-            color: white;
-        }
-
-        .contact .section-title {
-            color: #d9ff00;
-        }
-
         .contact-box {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
+            background: #c8ff00;
+            border: 6px solid #111;
+            padding: 50px;
+            box-shadow: 15px 15px 0 #ff3131;
         }
 
-        .contact-info {
-            font-size: 25px;
+        .contact-box h3 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .contact-box p {
+            font-size: 21px;
             font-weight: 700;
-        }
-
-        .contact-info a {
-            color: #d9ff00;
-            display: block;
-            margin-top: 15px;
-            text-decoration: none;
-        }
-
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        input,
-        textarea {
-            width: 100%;
-            padding: 18px;
-            border: 4px solid white;
-            background: #222;
-            color: white;
-            font-size: 17px;
-            font-family: inherit;
-        }
-
-        textarea {
-            min-height: 150px;
-            resize: vertical;
-        }
-
-        button {
-            padding: 18px;
-            border: 4px solid #fff;
-            background: #ff3b30;
-            color: #111;
-            font-size: 20px;
-            font-weight: 1000;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background: #d9ff00;
+            line-height: 1.7;
         }
 
         /* FOOTER */
         footer {
-            padding: 25px 5%;
-            background: #d9ff00;
-            border-top: 5px solid #111;
-            display: flex;
-            justify-content: space-between;
-            font-weight: 900;
+            background: #111;
+            color: white;
+            padding: 40px 5%;
+            text-align: center;
+            border-top: 10px solid #ff3131;
+        }
+
+        footer p {
+            font-weight: 700;
         }
 
         /* MOBILE */
         @media (max-width: 800px) {
 
-            header {
+            nav {
                 flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
                 gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
             }
 
             nav a {
-                margin: 0 8px;
-                font-size: 13px;
+                font-size: 14px;
             }
 
             .hero {
@@ -367,31 +335,34 @@
             }
 
             .hero h1 {
-                font-size: 70px;
+                font-size: 75px;
                 letter-spacing: -5px;
             }
 
-            .about,
-            .contact-box {
-                grid-template-columns: 1fr;
+            .hero-text {
+                font-size: 18px;
             }
 
-            .project-grid,
-            .hobby-grid {
+            .about-grid,
+            .projects,
+            .hobbies {
                 grid-template-columns: 1fr;
             }
 
             .section-title {
-                font-size: 55px;
+                font-size: 60px;
             }
 
-            .stats {
-                grid-template-columns: 1fr;
+            .terminal {
+                transform: none;
             }
 
-            footer {
-                flex-direction: column;
-                gap: 10px;
+            .terminal-screen {
+                font-size: 13px;
+            }
+
+            .hobby h3 {
+                font-size: 42px;
             }
         }
     </style>
@@ -399,369 +370,215 @@
 
 <body>
 
-    <!-- HEADER -->
-    <header>
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">SSV.HASMiTHA_AI</div>
 
-        <div class="logo">
-            SSV.HASMITHA
+        <ul>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- HERO -->
+    <header class="hero">
+
+        <div>
+            <h1>
+                BUILD<br>
+                <span>SMART</span><br>
+                STUFF.
+            </h1>
+
+            <p class="hero-text">
+                Hello! I'm <strong>SSV Hasmitha</strong> — a B.Tech student
+                at <strong>Sai University</strong> interested in Artificial
+                Intelligence, technology, creativity and digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn">EXPLORE ME →</a>
+                <a href="#contact" class="btn">CONTACT</a>
+            </div>
         </div>
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#hobbies">Hobbies</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
+
+        <!-- AI TERMINAL -->
+        <div class="terminal-wrapper">
+            <div class="terminal">
+
+                <h2>AI_SYSTEM.exe</h2>
+
+                <div class="terminal-screen">
+                    &gt; initializing portfolio...<br>
+                    &gt; USER: SSV HASMITHA<br>
+                    &gt; STATUS: STUDENT<br>
+                    &gt; UNIVERSITY: SAI UNIVERSITY<br>
+                    &gt; INTEREST: ARTIFICIAL INTELLIGENCE<br>
+                    &gt; CREATIVITY: 100%<br>
+                    &gt; HOBBY_01: DANCING<br>
+                    &gt; HOBBY_02: CHESS<br>
+                    &gt; STATUS: BUILDING THE FUTURE<span class="cursor">_</span>
+                </div>
+
+            </div>
+        </div>
 
     </header>
 
 
-    <!-- HERO -->
-    <main>
+    <!-- ABOUT -->
+    <section id="about">
 
-        <section class="hero">
+        <h2 class="section-title">
+            ABOUT<br><span>ME.</span>
+        </h2>
 
-            <div>
+        <div class="about-grid">
 
-                <h1>
-                    HELLO<br>
-                    I'M <span>HAS</span><br>
-                    MITHA.
-                </h1>
-
-                <p class="hero-text">
-                    I'm <strong>SSV Hasmitha</strong>, a B.Tech student
-                    at <strong>Sai University</strong> who is passionate
-                    about technology, creativity, Artificial Intelligence
-                    and building interesting digital experiences.
-                </p>
-
-            </div>
-
-
-            <div class="ai-box">
-
-                <h2>HASMITHA_AI.exe</h2>
-
-                <div class="terminal">
-                    > initializing portfolio...<br><br>
-                    > NAME: SSV HASMITHA<br>
-                    > STATUS: B.TECH STUDENT<br>
-                    > UNIVERSITY: SAI UNIVERSITY<br>
-                    > AI: EXPLORING<br>
-                    > DANCE: ACTIVE<br>
-                    > CHESS: ACTIVE<br><br>
-                    > STATUS: READY TO CREATE_
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT -->
-        <section class="about" id="about">
-
-            <div>
-
-                <h2 class="section-title">
-                    ABOUT<br>ME
-                </h2>
+            <div class="card">
+                <h3>WHO AM I?</h3>
 
                 <p>
-                    I'm SSV Hasmitha, a B.Tech student at Sai University.
-                    I enjoy learning new technologies, developing websites,
-                    exploring AI and solving problems creatively.
+                    I'm <strong>SSV Hasmitha</strong>, a B.Tech student
+                    at Sai University. I am passionate about learning
+                    technology and exploring the possibilities of
+                    Artificial Intelligence.
                 </p>
-
             </div>
 
+            <div class="card">
+                <h3>MY APPROACH</h3>
 
-            <div class="stats">
-
-                <div class="stat">
-                    <h3>01</h3>
-                    <p>B.Tech Student</p>
-                </div>
-
-                <div class="stat">
-                    <h3>02</h3>
-                    <p>AI Explorer</p>
-                </div>
-
-                <div class="stat">
-                    <h3>03</h3>
-                    <p>Creative Thinker</p>
-                </div>
-
-                <div class="stat">
-                    <h3>04</h3>
-                    <p>Problem Solver</p>
-                </div>
-
+                <p>
+                    I enjoy learning new concepts, solving problems,
+                    experimenting with technology and combining
+                    creativity with technical skills to create useful
+                    digital experiences.
+                </p>
             </div>
 
-        </section>
+        </div>
+
+    </section>
 
 
-        <!-- SKILLS -->
-        <section class="skills" id="skills">
+    <!-- SKILLS -->
+    <section id="skills">
 
-            <h2 class="section-title">
-                SKILLS
-            </h2>
+        <h2 class="section-title">
+            MY<br><span>SKILLS.</span>
+        </h2>
 
-            <div class="skill-grid">
+        <div class="skills">
 
-                <div class="skill">HTML5</div>
-                <div class="skill">CSS3</div>
-                <div class="skill">JavaScript</div>
-                <div class="skill">Python</div>
-                <div class="skill">C</div>
-                <div class="skill">GitHub</div>
-                <div class="skill">AI / ML</div>
-                <div class="skill">Web Development</div>
-                <div class="skill">Problem Solving</div>
+            <div class="skill">PYTHON</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JAVASCRIPT</div>
+            <div class="skill">ARTIFICIAL INTELLIGENCE</div>
+            <div class="skill">PROBLEM SOLVING</div>
+            <div class="skill">CREATIVITY</div>
+            <div class="skill">TEAMWORK</div>
 
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects">
+
+        <h2 class="section-title">
+            MY<br><span>PROJECTS.</span>
+        </h2>
+
+        <div class="projects">
+
+            <div class="project">
+                <h3>01 / AI PORTFOLIO</h3>
+
+                <p>
+                    A brutalist-style personal portfolio designed
+                    using HTML and CSS. The website presents my
+                    education, skills, interests and personality
+                    through a bold AI-inspired interface.
+                </p>
             </div>
 
-        </section>
+            <div class="project">
+                <h3>02 / WEB DESIGN</h3>
 
-
-        <!-- HOBBIES -->
-        <section class="hobbies" id="hobbies">
-
-            <h2 class="section-title">
-                HOBBIES
-            </h2>
-
-            <div class="hobby-grid">
-
-                <div class="hobby">
-                    <h3>💃 DANCING</h3>
-
-                    <p>
-                        Dancing is one of my favourite ways to express
-                        creativity, energy and personality.
-                    </p>
-                </div>
-
-
-                <div class="hobby">
-                    <h3>♟ CHESS</h3>
-
-                    <p>
-                        I enjoy playing chess and challenging myself
-                        with strategy, planning and logical thinking.
-                    </p>
-                </div>
-
-
-                <div class="hobby">
-                    <h3>💻 TECHNOLOGY</h3>
-
-                    <p>
-                        I enjoy exploring new technologies, coding and
-                        learning about Artificial Intelligence.
-                    </p>
-                </div>
-
+                <p>
+                    Responsive web design projects created while
+                    learning frontend development, focusing on
+                    clean layouts, usability and creative visual
+                    design.
+                </p>
             </div>
 
-        </section>
+        </div>
+
+    </section>
 
 
-        <!-- PROJECTS -->
-        <section class="projects" id="projects">
+    <!-- HOBBIES -->
+    <section>
 
-            <h2 class="section-title">
-                PROJECTS
-            </h2>
+        <h2 class="section-title">
+            WHAT I<br><span>LOVE.</span>
+        </h2>
 
+        <div class="hobbies">
 
-            <div class="project-grid">
-
-                <article class="project">
-
-                    <span class="project-number">
-                        PROJECT_01
-                    </span>
-
-                    <h3>MediCare Plus</h3>
-
-                    <p>
-                        A healthcare website designed to provide
-                        information about medical services,
-                        appointments and healthcare solutions.
-                    </p>
-
-                    <span class="project-tag">
-                        HTML / CSS / JS
-                    </span>
-
-                </article>
-
-
-                <article class="project">
-
-                    <span class="project-number">
-                        PROJECT_02
-                    </span>
-
-                    <h3>Hotel Website</h3>
-
-                    <p>
-                        A responsive hotel website featuring rooms,
-                        services, gallery and contact sections.
-                    </p>
-
-                    <span class="project-tag">
-                        HTML / CSS / JS
-                    </span>
-
-                </article>
-
-
-                <article class="project">
-
-                    <span class="project-number">
-                        PROJECT_03
-                    </span>
-
-                    <h3>AI Explorer</h3>
-
-                    <p>
-                        An AI-inspired project concept focused on
-                        exploring intelligent digital experiences
-                        and modern technology.
-                    </p>
-
-                    <span class="project-tag">
-                        AI / PYTHON
-                    </span>
-
-                </article>
-
-
-                <article class="project">
-
-                    <span class="project-number">
-                        PROJECT_04
-                    </span>
-
-                    <h3>Portfolio</h3>
-
-                    <p>
-                        A brutalist personal portfolio created to
-                        showcase my skills, hobbies, projects and
-                        journey as a B.Tech student.
-                    </p>
-
-                    <span class="project-tag">
-                        BRUTALISM
-                    </span>
-
-                </article>
-
+            <div class="hobby">
+                <div class="hobby-number">01 / HOBBY</div>
+                <h3>💃 DANCING</h3>
             </div>
 
-        </section>
-
-
-        <!-- CONTACT -->
-        <section class="contact" id="contact">
-
-            <h2 class="section-title">
-                LET'S<br>TALK.
-            </h2>
-
-
-            <div class="contact-box">
-
-                <div class="contact-info">
-
-                    <p>
-                        Interested in technology, collaboration or
-                        creative projects? Feel free to connect with me.
-                    </p>
-
-                    <a href="mailto:yourname@email.com">
-                        Email → yourname@email.com
-                    </a>
-
-                    <a href="#">
-                        GitHub → Add your GitHub
-                    </a>
-
-                    <a href="#">
-                        LinkedIn → Add your LinkedIn
-                    </a>
-
-                </div>
-
-
-                <form onsubmit="sendMessage(event)">
-
-                    <input
-                        type="text"
-                        placeholder="YOUR NAME"
-                        required
-                    >
-
-                    <input
-                        type="email"
-                        placeholder="YOUR EMAIL"
-                        required
-                    >
-
-                    <textarea
-                        placeholder="YOUR MESSAGE"
-                        required
-                    ></textarea>
-
-                    <button type="submit">
-                        SEND MESSAGE →
-                    </button>
-
-                </form>
-
+            <div class="hobby">
+                <div class="hobby-number">02 / HOBBY</div>
+                <h3>♟ CHESS</h3>
             </div>
 
-        </section>
+        </div>
 
-    </main>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2 class="section-title">
+            LET'S<br><span>CONNECT.</span>
+        </h2>
+
+        <div class="contact-box">
+
+            <h3>SSV HASMITHA</h3>
+
+            <p>
+                B.Tech Student<br>
+                Sai University<br><br>
+
+                Interested in Artificial Intelligence,
+                technology, web development and creative
+                digital experiences.
+            </p>
+
+        </div>
+
+    </section>
 
 
     <!-- FOOTER -->
     <footer>
-
-        <span>
-            © 2026 SSV HASMITHA
-        </span>
-
-        <span>
-            B.TECH • SAI UNIVERSITY • AI EXPLORER
-        </span>
-
+        <p>© 2026 SSV Hasmitha — BUILT WITH HTML + CSS + AI ENERGY.</p>
     </footer>
 
 
-    <script>
-
-        function sendMessage(event) {
-
-            event.preventDefault();
-
-            alert(
-                "Thank you for visiting my portfolio! " +
-                "The contact form is ready to be connected to an email service."
-            );
-
-        }
-
-    </script>
-
 </body>
 </html>
-```
