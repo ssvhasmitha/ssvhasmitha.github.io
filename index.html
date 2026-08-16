@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SSV Hasmitha | AI Portfolio</title>
+    <title>SSV Hasmitha | Portfolio</title>
 
     <meta name="description"
-          content="Portfolio of SSV Hasmitha, a B.Tech student at Sai University interested in Artificial Intelligence, technology and creative digital experiences.">
+          content="Portfolio of SSV Hasmitha, a B.Tech student at Sai University interested in technology, innovation and creative digital experiences.">
 
     <style>
+
         * {
             margin: 0;
             padding: 0;
@@ -22,75 +23,165 @@
 
         body {
             font-family: Arial, Helvetica, sans-serif;
-            background: #f4f0e8;
-            color: #111;
+            color: white;
+
+            background:
+                radial-gradient(circle at 10% 20%, #5b21b6 0%, transparent 30%),
+                radial-gradient(circle at 90% 10%, #0ea5e9 0%, transparent 30%),
+                radial-gradient(circle at 50% 90%, #ec4899 0%, transparent 35%),
+                linear-gradient(135deg, #08001c, #10183d, #07111f);
+
+            min-height: 100vh;
             overflow-x: hidden;
         }
 
-        /* NAVBAR */
+
+        /* BACKGROUND GLOW */
+
+        body::before {
+            content: "";
+            position: fixed;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: #22d3ee;
+            filter: blur(130px);
+            opacity: 0.25;
+            top: 20%;
+            left: -150px;
+            z-index: -1;
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: #a855f7;
+            filter: blur(130px);
+            opacity: 0.25;
+            bottom: 10%;
+            right: -150px;
+            z-index: -1;
+        }
+
+
+        /* GLASS EFFECT */
+
+        .glass {
+            background: rgba(255, 255, 255, 0.10);
+            border: 1px solid rgba(255, 255, 255, 0.20);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+
+            box-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.35),
+                inset 0 1px 1px rgba(255, 255, 255, 0.15);
+        }
+
+
+        /* NAVIGATION */
+
         nav {
-            background: #c8ff00;
-            border-bottom: 10px solid #111;
-            padding: 25px 5%;
+            width: 90%;
+            margin: 20px auto;
+            padding: 20px 30px;
+
+            border-radius: 20px;
+
+            background: rgba(255, 255, 255, 0.10);
+            border: 1px solid rgba(255, 255, 255, 0.20);
+
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+
             display: flex;
             justify-content: space-between;
             align-items: center;
+
             position: sticky;
-            top: 0;
+            top: 15px;
             z-index: 1000;
+
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
         }
 
         .logo {
-            font-size: 28px;
-            font-weight: 1000;
-            letter-spacing: -2px;
+            font-size: 25px;
+            font-weight: 900;
+            letter-spacing: -1px;
         }
 
         nav ul {
             display: flex;
             list-style: none;
-            gap: 35px;
+            gap: 30px;
         }
 
         nav a {
+            color: white;
             text-decoration: none;
-            color: #111;
-            font-weight: 900;
-            font-size: 18px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
         }
 
         nav a:hover {
-            color: #ff3131;
+            color: #67e8f9;
         }
 
+
         /* HERO */
+
         .hero {
+            width: 90%;
             min-height: 90vh;
-            padding: 80px 5%;
+            margin: auto;
+
             display: grid;
             grid-template-columns: 1.1fr 0.9fr;
-            gap: 50px;
+            gap: 60px;
+
             align-items: center;
+            padding: 70px 0;
         }
 
         .hero h1 {
-            font-size: clamp(70px, 10vw, 150px);
-            line-height: 0.78;
-            font-weight: 1000;
-            letter-spacing: -8px;
+            font-size: clamp(65px, 9vw, 135px);
+            line-height: 0.85;
+            letter-spacing: -7px;
+            font-weight: 900;
         }
 
         .hero h1 span {
-            color: #ff3131;
+            background: linear-gradient(
+                90deg,
+                #67e8f9,
+                #a78bfa,
+                #f0abfc
+            );
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .hero-text {
-            margin-top: 45px;
-            font-size: 22px;
-            font-weight: 700;
-            line-height: 1.5;
-            max-width: 700px;
+            margin-top: 35px;
+            max-width: 650px;
+
+            font-size: 21px;
+            line-height: 1.7;
+
+            color: #dbeafe;
         }
+
+        .hero-text strong {
+            color: white;
+        }
+
+
+        /* BUTTONS */
 
         .hero-buttons {
             margin-top: 30px;
@@ -101,48 +192,73 @@
 
         .btn {
             display: inline-block;
-            padding: 18px 28px;
-            background: #111;
+            padding: 15px 25px;
+
             color: white;
             text-decoration: none;
-            font-weight: 900;
-            border: 4px solid #111;
-            box-shadow: 8px 8px 0 #ff3131;
+
+            font-weight: 800;
+
+            border-radius: 12px;
+
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.25);
+
+            backdrop-filter: blur(15px);
+
+            transition: 0.3s;
         }
 
         .btn:hover {
-            background: #c8ff00;
-            color: #111;
-            transform: translate(4px, 4px);
-            box-shadow: 4px 4px 0 #ff3131;
+            background: rgba(103,232,249,0.25);
+            border-color: #67e8f9;
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(103,232,249,0.25);
         }
 
-        /* TERMINAL */
-        .terminal-wrapper {
-            position: relative;
-        }
 
-        .terminal {
-            background: #111;
-            color: #c8ff00;
+        /* PROFILE CARD */
+
+        .profile-card {
             padding: 35px;
-            border: 5px solid #111;
-            box-shadow: 15px 15px 0 #ff3131;
+            border-radius: 25px;
+
+            background: rgba(10, 15, 35, 0.45);
+
+            border: 1px solid rgba(255,255,255,0.25);
+
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+
+            box-shadow:
+                0 20px 60px rgba(0,0,0,0.45),
+                inset 0 1px 1px rgba(255,255,255,0.15);
+
             transform: rotate(2deg);
         }
 
-        .terminal h2 {
+        .profile-card h2 {
+            color: #67e8f9;
             font-size: 30px;
-            margin-bottom: 30px;
+            margin-bottom: 25px;
         }
 
-        .terminal-screen {
-            border: 3px solid white;
+        .profile-screen {
+            border-radius: 15px;
+
             padding: 25px;
-            background: #222;
+
+            background: rgba(0,0,0,0.35);
+
+            border: 1px solid rgba(255,255,255,0.2);
+
             font-family: "Courier New", monospace;
+
+            color: #a7f3d0;
+
             line-height: 2;
-            font-size: 16px;
+
+            font-size: 15px;
         }
 
         .cursor {
@@ -155,25 +271,37 @@
             }
         }
 
+
         /* SECTIONS */
+
         section {
-            padding: 100px 5%;
-            border-top: 10px solid #111;
+            width: 90%;
+            margin: auto;
+            padding: 100px 0;
         }
 
         .section-title {
-            font-size: clamp(50px, 8vw, 110px);
-            font-weight: 1000;
-            line-height: 0.85;
-            margin-bottom: 60px;
+            font-size: clamp(55px, 8vw, 100px);
+            line-height: 0.9;
             letter-spacing: -5px;
+            font-weight: 900;
+            margin-bottom: 55px;
         }
 
         .section-title span {
-            color: #ff3131;
+            background: linear-gradient(
+                90deg,
+                #67e8f9,
+                #a78bfa
+            );
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
+
         /* ABOUT */
+
         .about-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -181,45 +309,58 @@
         }
 
         .card {
-            background: white;
-            border: 5px solid #111;
             padding: 35px;
-            box-shadow: 12px 12px 0 #111;
+            border-radius: 22px;
         }
 
         .card h3 {
-            font-size: 32px;
+            font-size: 30px;
             margin-bottom: 20px;
+            color: #67e8f9;
         }
 
         .card p {
-            font-size: 20px;
-            line-height: 1.6;
-            font-weight: 600;
+            font-size: 18px;
+            line-height: 1.7;
+            color: #dbeafe;
         }
 
+
         /* SKILLS */
+
         .skills {
             display: flex;
             flex-wrap: wrap;
-            gap: 18px;
+            gap: 15px;
         }
 
         .skill {
-            background: #c8ff00;
-            border: 4px solid #111;
-            padding: 18px 25px;
-            font-size: 20px;
-            font-weight: 1000;
-            box-shadow: 6px 6px 0 #111;
+            padding: 17px 24px;
+
+            border-radius: 50px;
+
+            background: rgba(255,255,255,0.10);
+
+            border: 1px solid rgba(255,255,255,0.20);
+
+            backdrop-filter: blur(15px);
+
+            font-weight: 800;
+
+            color: #e0f2fe;
+
+            transition: 0.3s;
         }
 
-        .skill:nth-child(even) {
-            background: #ff3131;
-            color: white;
+        .skill:hover {
+            transform: translateY(-5px);
+            background: rgba(103,232,249,0.18);
+            border-color: #67e8f9;
         }
+
 
         /* PROJECTS */
+
         .projects {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -227,25 +368,31 @@
         }
 
         .project {
-            background: #111;
-            color: white;
             padding: 35px;
-            border: 5px solid #111;
-            box-shadow: 12px 12px 0 #c8ff00;
+            border-radius: 22px;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-8px);
+            border-color: rgba(103,232,249,0.5);
         }
 
         .project h3 {
-            font-size: 35px;
-            color: #c8ff00;
+            color: #67e8f9;
+            font-size: 30px;
             margin-bottom: 20px;
         }
 
         .project p {
+            color: #dbeafe;
             font-size: 18px;
-            line-height: 1.6;
+            line-height: 1.7;
         }
 
+
         /* HOBBIES */
+
         .hobbies {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -253,65 +400,82 @@
         }
 
         .hobby {
-            min-height: 250px;
+            min-height: 260px;
+
             padding: 35px;
-            border: 5px solid #111;
-            background: #ff3131;
-            color: white;
-            box-shadow: 12px 12px 0 #111;
+
+            border-radius: 25px;
+
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+
+            transition: 0.3s;
         }
 
-        .hobby:nth-child(2) {
-            background: #c8ff00;
-            color: #111;
+        .hobby:hover {
+            transform: translateY(-10px) scale(1.01);
+            background: rgba(255,255,255,0.15);
         }
 
         .hobby-number {
-            font-size: 25px;
-            font-weight: 1000;
+            font-size: 18px;
+            color: #67e8f9;
+            font-weight: 900;
         }
 
         .hobby h3 {
-            font-size: 55px;
-            font-weight: 1000;
+            font-size: 40px;
+            font-weight: 900;
         }
 
+
         /* CONTACT */
+
         .contact-box {
-            background: #c8ff00;
-            border: 6px solid #111;
             padding: 50px;
-            box-shadow: 15px 15px 0 #ff3131;
+            border-radius: 25px;
         }
 
         .contact-box h3 {
-            font-size: 50px;
+            font-size: 45px;
             margin-bottom: 20px;
+
+            background: linear-gradient(
+                90deg,
+                #67e8f9,
+                #c084fc
+            );
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .contact-box p {
-            font-size: 21px;
-            font-weight: 700;
-            line-height: 1.7;
+            font-size: 20px;
+            line-height: 1.8;
+            color: #dbeafe;
         }
+
 
         /* FOOTER */
+
         footer {
-            background: #111;
-            color: white;
-            padding: 40px 5%;
+            width: 90%;
+            margin: 30px auto;
+
+            padding: 30px;
+
+            border-radius: 20px;
+
             text-align: center;
-            border-top: 10px solid #ff3131;
+
+            color: #cbd5e1;
         }
 
-        footer p {
-            font-weight: 700;
-        }
 
         /* MOBILE */
+
         @media (max-width: 800px) {
 
             nav {
@@ -326,21 +490,25 @@
             }
 
             nav a {
-                font-size: 14px;
+                font-size: 13px;
             }
 
             .hero {
                 grid-template-columns: 1fr;
-                padding-top: 60px;
+                padding-top: 50px;
             }
 
             .hero h1 {
-                font-size: 75px;
+                font-size: 70px;
                 letter-spacing: -5px;
             }
 
             .hero-text {
                 font-size: 18px;
+            }
+
+            .profile-card {
+                transform: none;
             }
 
             .about-grid,
@@ -353,26 +521,37 @@
                 font-size: 60px;
             }
 
-            .terminal {
-                transform: none;
-            }
-
-            .terminal-screen {
-                font-size: 13px;
+            .profile-screen {
+                font-size: 12px;
             }
 
             .hobby h3 {
-                font-size: 42px;
+                font-size: 32px;
+            }
+
+            .contact-box {
+                padding: 30px;
+            }
+
+            .contact-box h3 {
+                font-size: 35px;
             }
         }
+
     </style>
 </head>
 
+
 <body>
 
+
     <!-- NAVIGATION -->
+
     <nav>
-        <div class="logo">SSV.HASMiTHA_AI</div>
+
+        <div class="logo">
+            SSV.HASMITHA
+        </div>
 
         <ul>
             <li><a href="#about">ABOUT</a></li>
@@ -380,13 +559,17 @@
             <li><a href="#projects">PROJECTS</a></li>
             <li><a href="#contact">CONTACT</a></li>
         </ul>
+
     </nav>
 
 
+
     <!-- HERO -->
+
     <header class="hero">
 
         <div>
+
             <h1>
                 BUILD<br>
                 <span>SMART</span><br>
@@ -394,71 +577,106 @@
             </h1>
 
             <p class="hero-text">
-                Hello! I'm <strong>SSV Hasmitha</strong> — a B.Tech student
-                at <strong>Sai University</strong> interested in Artificial
-                Intelligence, technology, creativity and digital experiences.
+
+                Hello! I'm <strong>SSV Hasmitha</strong> —
+                a B.Tech student at <strong>Sai University</strong>
+                interested in technology, innovation and
+                creating new digital experiences.
+
             </p>
 
             <div class="hero-buttons">
-                <a href="#about" class="btn">EXPLORE ME →</a>
-                <a href="#contact" class="btn">CONTACT</a>
+
+                <a href="#about" class="btn">
+                    EXPLORE ME →
+                </a>
+
+                <a href="#contact" class="btn">
+                    CONTACT
+                </a>
+
             </div>
+
         </div>
 
 
-        <!-- AI TERMINAL -->
-        <div class="terminal-wrapper">
-            <div class="terminal">
 
-                <h2>AI_SYSTEM.exe</h2>
+        <!-- PROFILE CARD -->
 
-                <div class="terminal-screen">
-                    &gt; initializing portfolio...<br>
-                    &gt; USER: SSV HASMITHA<br>
-                    &gt; STATUS: STUDENT<br>
-                    &gt; UNIVERSITY: SAI UNIVERSITY<br>
-                    &gt; INTEREST: ARTIFICIAL INTELLIGENCE<br>
-                    &gt; CREATIVITY: 100%<br>
-                    &gt; HOBBY_01: DANCING<br>
-                    &gt; HOBBY_02: CHESS<br>
-                    &gt; STATUS: BUILDING THE FUTURE<span class="cursor">_</span>
-                </div>
+        <div class="profile-card">
+
+            <h2>PROFILE.exe</h2>
+
+            <div class="profile-screen">
+
+                &gt; initializing portfolio...<br>
+
+                &gt; USER: SSV HASMITHA<br>
+
+                &gt; STATUS: B.TECH STUDENT<br>
+
+                &gt; UNIVERSITY: SAI UNIVERSITY<br>
+
+                &gt; INTEREST: TECHNOLOGY & INNOVATION<br>
+
+                &gt; CREATIVITY: 100%<br>
+
+                &gt; IDEA_01: INNOVATING NEW IDEAS<br>
+
+                &gt; IDEA_02: CREATING SOMETHING NEW<br>
+
+                &gt; STATUS: BUILDING THE FUTURE<span class="cursor">_</span>
 
             </div>
+
         </div>
 
     </header>
 
 
+
     <!-- ABOUT -->
+
     <section id="about">
 
         <h2 class="section-title">
-            ABOUT<br><span>ME.</span>
+            ABOUT<br>
+            <span>ME.</span>
         </h2>
+
 
         <div class="about-grid">
 
-            <div class="card">
+            <div class="card glass">
+
                 <h3>WHO AM I?</h3>
 
                 <p>
-                    I'm <strong>SSV Hasmitha</strong>, a B.Tech student
-                    at Sai University. I am passionate about learning
-                    technology and exploring the possibilities of
-                    Artificial Intelligence.
+
+                    I'm <strong>SSV Hasmitha</strong>,
+                    a B.Tech student at Sai University.
+                    I am interested in technology,
+                    innovation and exploring new ideas
+                    to create useful and creative solutions.
+
                 </p>
+
             </div>
 
-            <div class="card">
+
+            <div class="card glass">
+
                 <h3>MY APPROACH</h3>
 
                 <p>
-                    I enjoy learning new concepts, solving problems,
-                    experimenting with technology and combining
-                    creativity with technical skills to create useful
-                    digital experiences.
+
+                    I enjoy learning new concepts,
+                    solving problems, innovating new ideas
+                    and creating something new by combining
+                    creativity with technology.
+
                 </p>
+
             </div>
 
         </div>
@@ -466,107 +684,182 @@
     </section>
 
 
+
     <!-- SKILLS -->
+
     <section id="skills">
 
         <h2 class="section-title">
-            MY<br><span>SKILLS.</span>
+
+            MY<br>
+            <span>SKILLS.</span>
+
         </h2>
+
 
         <div class="skills">
 
             <div class="skill">PYTHON</div>
+
             <div class="skill">HTML</div>
+
             <div class="skill">CSS</div>
+
             <div class="skill">JAVASCRIPT</div>
-            <div class="skill">ARTIFICIAL INTELLIGENCE</div>
+
             <div class="skill">PROBLEM SOLVING</div>
+
+            <div class="skill">INNOVATION</div>
+
             <div class="skill">CREATIVITY</div>
+
             <div class="skill">TEAMWORK</div>
+
+            <div class="skill">WEB DESIGN</div>
 
         </div>
 
     </section>
+
 
 
     <!-- PROJECTS -->
+
     <section id="projects">
 
         <h2 class="section-title">
-            MY<br><span>PROJECTS.</span>
+
+            MY<br>
+            <span>PROJECTS.</span>
+
         </h2>
+
 
         <div class="projects">
 
-            <div class="project">
-                <h3>01 / AI PORTFOLIO</h3>
+
+            <div class="project glass">
+
+                <h3>
+                    01 / PERSONAL PORTFOLIO
+                </h3>
 
                 <p>
-                    A brutalist-style personal portfolio designed
-                    using HTML and CSS. The website presents my
-                    education, skills, interests and personality
-                    through a bold AI-inspired interface.
+
+                    A modern glassmorphism personal portfolio
+                    designed using HTML and CSS. The website
+                    presents my education, skills, interests
+                    and personality through a clean,
+                    modern interface.
+
                 </p>
+
             </div>
 
-            <div class="project">
-                <h3>02 / WEB DESIGN</h3>
+
+
+            <div class="project glass">
+
+                <h3>
+                    02 / WEB DESIGN
+                </h3>
 
                 <p>
-                    Responsive web design projects created while
-                    learning frontend development, focusing on
-                    clean layouts, usability and creative visual
-                    design.
+
+                    Responsive web design projects created
+                    while learning frontend development,
+                    focusing on usability, creativity and
+                    modern visual design.
+
                 </p>
+
             </div>
+
 
         </div>
 
     </section>
 
 
-    <!-- HOBBIES -->
+
+    <!-- HOBBIES / INTERESTS -->
+
     <section>
 
         <h2 class="section-title">
-            WHAT I<br><span>LOVE.</span>
+
+            WHAT I<br>
+            <span>LOVE.</span>
+
         </h2>
+
 
         <div class="hobbies">
 
-            <div class="hobby">
-                <div class="hobby-number">01 / HOBBY</div>
-                <h3>💃 DANCING</h3>
+
+            <div class="hobby glass">
+
+                <div class="hobby-number">
+                    01 / INTEREST
+                </div>
+
+                <h3>
+                    💡 INNOVATING<br>
+                    NEW IDEAS
+                </h3>
+
             </div>
 
-            <div class="hobby">
-                <div class="hobby-number">02 / HOBBY</div>
-                <h3>♟ CHESS</h3>
+
+
+            <div class="hobby glass">
+
+                <div class="hobby-number">
+                    02 / INTEREST
+                </div>
+
+                <h3>
+                    🚀 CREATING<br>
+                    SOMETHING NEW
+                </h3>
+
             </div>
+
 
         </div>
 
     </section>
 
 
+
     <!-- CONTACT -->
+
     <section id="contact">
 
         <h2 class="section-title">
-            LET'S<br><span>CONNECT.</span>
+
+            LET'S<br>
+            <span>CONNECT.</span>
+
         </h2>
 
-        <div class="contact-box">
 
-            <h3>SSV HASMITHA</h3>
+        <div class="contact-box glass">
+
+            <h3>
+                SSV HASMITHA
+            </h3>
 
             <p>
+
                 B.Tech Student<br>
+
                 Sai University<br><br>
 
-                Interested in Artificial Intelligence,
-                technology, web development and creative
-                digital experiences.
+                Interested in technology,
+                innovation, web development
+                and creating new digital experiences.
+
             </p>
 
         </div>
@@ -574,9 +867,16 @@
     </section>
 
 
+
     <!-- FOOTER -->
-    <footer>
-        <p>© 2026 SSV Hasmitha — BUILT WITH HTML + CSS + AI ENERGY.</p>
+
+    <footer class="glass">
+
+        <p>
+            © 2026 SSV Hasmitha —
+            BUILT WITH HTML + CSS.
+        </p>
+
     </footer>
 
 
