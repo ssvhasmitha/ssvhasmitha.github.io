@@ -1,149 +1,95 @@
 # ✨ SSV Hasmitha | Personal Portfolio
 
-<p align="center">
-  <strong>Building Smart Stuff. Creating New Ideas. Exploring Technology.</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-Frontend-E34F26?logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Responsive-Design-8A2BE2" />
-  <img src="https://img.shields.io/badge/Status-Completed-success" />
-</p>
-
----
-
-## 👩‍💻 About the Project
-
-Welcome to my personal portfolio website!
-
-This portfolio represents **SSV Hasmitha**, a B.Tech student at Sai University who is interested in technology, innovation, creativity and developing new digital experiences.
-
-The website is designed to showcase my introduction, educational background, technical skills, projects and interests through a modern and visually attractive interface.
-
-It features a creative glassmorphism design with gradient backgrounds, glowing effects, smooth transitions and responsive layouts.
-
-## 🌟 Features
-
-- Modern and creative portfolio design.
-- Glassmorphism UI with transparent cards.
-- Attractive gradient and glowing background effects.
-- Sticky navigation bar for easy navigation.
-- Hero section with personal introduction.
-- About Me section.
-- Technical and personal skills showcase.
-- Projects showcase.
-- Interests and creativity section.
-- Contact section.
-- Smooth scrolling navigation.
-- Interactive hover animations.
-- Responsive design for mobile and desktop devices.
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure |
-| CSS3 | Styling and visual design |
-| CSS Grid | Responsive layouts |
-| CSS Flexbox | Element alignment |
-| CSS Animations | Interactive visual effects |
-| CSS Gradients | Background design |
-| Glassmorphism | Modern UI appearance |
-| Media Queries | Mobile responsiveness |
-
-## 📂 Project Structure
-
-```text
-personal-portfolio/
-│
-├── index.html
-└── README.md
-```
-
-## 🎨 Design Highlights
-
-### Glassmorphism Design
-Transparent cards with background blur effects create a modern glass-like appearance.
-
-### Gradient Background
-Multiple radial gradients and dark background colours create a vibrant visual experience.
-
-### Interactive Elements
-Hover effects, glowing buttons and animated profile elements make the website engaging.
-
-### Responsive Layout
-CSS Grid, Flexbox and media queries help the website adapt to different screen sizes.
-
-## 🚀 How to Run the Project
-
-Follow these simple steps to view the portfolio locally.
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Open the Project Folder
-
-```bash
-cd personal-portfolio
-```
-
-### 3. Run the Website
-
-Open the `index.html` file in any modern web browser.
-
-No additional dependencies or installations are required.
-
-## 🌐 Live Website
-
-**Portfolio Link:** Add your deployed Netlify website URL here.
-
-## 🎯 Project Objectives
-
-- Create a professional personal portfolio.
-- Showcase personal introduction and technical skills.
-- Practise HTML and CSS development.
-- Explore modern web design techniques.
-- Implement responsive layouts.
-- Build an attractive digital identity.
-
-## 🔮 Future Enhancements
-
-- Add a downloadable resume.
-- Include more real-world projects.
-- Add GitHub and LinkedIn profile links.
-- Add a working contact form.
-- Introduce JavaScript-based animations.
-- Add a dedicated achievements and certifications section.
+Welcome to my personal portfolio repository! This website showcases my technical skills, projects, education, and interests in software development, data science, and artificial intelligence.
 
 ## 👩‍💻 About Me
 
-**Name:** SSV Hasmitha
+Hi, I'm **SSV Hasmitha**, a second-year B.Tech student at **Sai University**.
 
-**Education:** B.Tech Student
+I am passionate about building web applications, exploring AI technologies, and developing practical solutions through programming.
 
-**University:** Sai University
+I continuously work on improving my technical skills by building projects and solving coding problems.
 
-**Interests:**
-- Technology
-- Innovation
-- Web Development
-- Creative Problem Solving
-- Exploring New Ideas
+## 🛠️ Technical Skills
 
-## 📄 License
+- **Programming:** Python, SQL, JavaScript
+- **Frontend Development:** HTML, CSS, JavaScript, React
+- **Backend Development:** Backend Development Fundamentals
+- **Database Management:** SQL, Database Design
+- **Computer Science:** DSA, DAA
+- **Data Technologies:** Data Engineering, Data Processing, Data Wrangling
+- **Artificial Intelligence:** AI Engineering, ML Inference, AI-integrated Applications
+- **Web Development:** Full-Stack Development
 
-This project is created for personal portfolio and educational purposes.
+## 🚀 Featured Projects
+
+### 1. AI Summarizer & Grammar Checker
+An AI-integrated application focused on summarizing text and checking grammar.
+
+### 2. Frooty Scoops
+A full-stack web development project featuring an ice cream ordering application.
+
+### 3. Smart Attendance System
+A frontend project designed for a smart attendance management experience.
+
+### 4. AI-Based Household Detection
+An AI-focused project exploring household-related detection concepts.
+
+### 5. AI Tools Comparison – Medium Article
+An article comparing different AI tools and exploring their capabilities and applications.
+
+### 6. AI Template UI Hub
+A project focused on creating an organized user interface for AI-related templates.
+
+## 🎓 Education
+
+- **Sai University** — Bachelor of Technology (B.Tech), Currently pursuing 2nd year.
+- **Narayana Junior College** — Intermediate.
+- **Montessori School** — School Education.
+
+## 🌐 Portfolio Features
+
+- Modern dark-themed interface
+- Responsive design for desktop and mobile
+- Animated hero section
+- Interactive navigation
+- Technical skills showcase
+- Featured project cards
+- Education section
+- Contact and social media links
+- Scroll animations and interactive elements
+
+## 💻 Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 📬 Connect With Me
+
+- **Email:** [ssvhasmitha0410@gmail.com](mailto:ssvhasmitha0410@gmail.com)
+- **Phone:** +91 9490584530
+- **LinkedIn:** [Hasmitha Sukamanchi](https://www.linkedin.com/in/hasmitha-sukamanchi/)
+- **GitHub:** [ssvhasmitha](https://github.com/ssvhasmitha)
+
+## 📂 Run Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/ssvhasmitha/portfolio.git
+   ```
+
+2. Open the project folder.
+
+3. Open `index.html` in your browser.
+
+## 🎯 Career Goal
+
+To grow as a technology professional by building innovative applications, strengthening my software development skills, and exploring opportunities in AI engineering, full-stack development, and data science.
 
 ---
 
-<p align="center">
-  <strong>✨ BUILD SMART. THINK CREATIVE. INNOVATE THE FUTURE. ✨</strong>
-</p>
+⭐ **Thank you for visiting my portfolio!**
 
-<p align="center">
-  Designed & Developed by <strong>SSV Hasmitha</strong> 💜
-</p>
+*Designed and developed by SSV Hasmitha.*
