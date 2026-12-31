@@ -77,7 +77,7 @@ A project focused on creating an organized user interface for AI-related templat
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/ssvhasmitha/portfolio.git
+   git clone https://github.com/ssvhasmitha/ssvhasmitha.github.io
    ```
 
 2. Open the project folder.
